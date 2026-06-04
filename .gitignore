@@ -1,0 +1,48 @@
+# Neuroimaging / data files (do NOT publish patient data)
+*.nii
+*.nii.gz
+*.gii
+*.func.gii
+*.dscalar.nii
+*.dtseries.nii
+*.dlabel.nii
+*.mgz
+*.npy
+*.npz
+*.mat
+*.pkl
+*.h5
+*.feather
+*.parquet
+
+# Tabular data that may contain subject-level information (whitelist explicitly if needed)
+*.tsv
+*.xlsx
+*.xls
+
+# Outputs / figures / documents
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.eps
+*.docx
+*.pptx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,15 @@
+# Python 3.10
+numpy
+scipy
+scikit-learn
+pandas
+statsmodels
+matplotlib
+nibabel
+nilearn
+bctpy
+abagen==0.1.3
+gseapy==1.2.1
+neuromaps==0.0.5
+netneurotools==0.3.0
+# External (not pip): fMRIPrep, XCP-D, FSL PALM
